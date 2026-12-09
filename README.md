@@ -1,4 +1,4 @@
-# parsnip: catnip but for parsers
+# parsnip: catnip for parsers
 
 Verified printers and parsers for JSON, XML, CSS and HTML (and an SVG vocabulary), with
 proved right inverses: `parse (print x) ≈ x`.  Container free-monad ASTs that
